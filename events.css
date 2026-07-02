@@ -1,0 +1,195 @@
+/* ===== Page Header ===== */
+.events-header {
+  text-align: center;
+  padding: 60px 80px 20px;
+}
+
+.events-label {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.events-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 60px;
+  font-weight: 800;
+  color: #000000;
+}
+
+/* ===== Events List ===== */
+.events-list {
+  padding: 40px 80px 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* ===== Event Card ===== */
+.event-card {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 60px;
+  align-items: start;
+  background-color: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+}
+
+.event-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.event-details {
+  padding: 40px 40px 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.event-tag {
+  display: inline-block;
+  background-color: #2e266d;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.event-name {
+  font-family: "Playfair Display", serif;
+  font-size: 52px;
+  font-weight: 800;
+  color: #05021A;
+  line-height: 1;
+}
+
+.event-theme {
+  font-size: 16px;
+  color: #2e266d;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ===== Schedule ===== */
+.event-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.schedule-item {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 0.8fr;
+  gap: 10px;
+  padding: 14px 20px;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-item:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.schedule-day {
+  font-weight: 700;
+  font-size: 14px;
+  color: #05021A;
+}
+
+.schedule-title {
+  font-size: 14px;
+  color: #444;
+}
+
+.schedule-time {
+  font-size: 14px;
+  color: #2e266d;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+/* ===== Event Meta ===== */
+.event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.event-meta p {
+  font-size: 15px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.event-meta i {
+  color: #2e266d;
+  width: 16px;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .events-header {
+    padding: 40px 20px 20px;
+  }
+
+  .events-heading {
+    font-size: 36px;
+  }
+
+  .events-list {
+    padding: 20px 20px 60px;
+  }
+
+  .event-card {
+    grid-template-columns: 1fr;
+  }
+
+  .event-poster img {
+    height: 300px;
+    object-fit: cover;
+  }
+
+  .event-details {
+    padding: 24px;
+  }
+
+  .event-name {
+    font-size: 36px;
+  }
+
+  .schedule-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .schedule-time {
+    justify-content: flex-start;
+  }
+}

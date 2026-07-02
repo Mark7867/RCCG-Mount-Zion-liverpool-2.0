@@ -1,0 +1,562 @@
+/* ===== Hero ===== */
+.home-hero {
+  position: relative;
+  min-height: 100vh;
+  background-image: url("Assets/homepage/homepage img.webp");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(5, 2, 26, 0.92) 50%, rgba(46, 38, 109, 0.4) 100%);
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+.home-hero-label {
+  font-size: 18px;
+  color: #f4c542;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.home-hero-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 72px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.home-hero-tagline {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.home-hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-hero-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f4c542;
+  color: #000000;
+  text-decoration: none;
+  padding: 16px 36px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.home-hero-btn-primary:hover {
+  background-color: #e0ad2e;
+  color: white;
+}
+
+.home-hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: transparent;
+  color: white;
+  text-decoration: none;
+  padding: 16px 36px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 2px solid white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.home-hero-btn-secondary:hover {
+  background-color: white;
+  color: #05021A;
+}
+
+/* ===== Service Times ===== */
+.service-times {
+  background-color: #05021A;
+  padding: 80px 80px;
+}
+
+.service-times-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.service-time-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+}
+
+.service-time-item i {
+  font-size: 40px;
+  color: #f4c542;
+  flex-shrink: 0;
+}
+
+.service-time-item h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.service-time-item p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.service-divider {
+  width: 2px;
+  height: 90px;
+  background-color: rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+
+.home-section-label {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #f5ffea;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.home-section-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 800;
+  color: #05021A;
+  margin-bottom: 20px;
+}
+
+.home-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #2e266d;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  transition: gap 0.3s ease;
+}
+
+.home-link-btn:hover {
+  gap: 14px;
+}
+
+/* ===== About Snippet ===== */
+.home-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 100px 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.home-about-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.home-about-image img,
+.home-event-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.home-about-text {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* ===== Upcoming Events ===== */
+.home-events {
+  padding: 80px;
+  background-color: #f9f9f9;
+}
+
+.home-events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1400px;
+  margin: 0 auto 40px;
+}
+
+.home-event-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.home-event-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home-event-info {
+  padding: 40px 40px 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.home-event-tag {
+  display: inline-block;
+  background-color: #2e266d;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.home-event-name {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  font-weight: 800;
+  color: #05021A;
+  line-height: 1;
+}
+
+.home-event-theme {
+  font-size: 15px;
+  color: #2e266d;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.home-event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.home-event-meta p {
+  font-size: 15px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-event-meta i {
+  color: #2e266d;
+  width: 16px;
+}
+
+/* ===== Media Teaser ===== */
+.home-media {
+  background-image:
+    linear-gradient(to right, rgba(5, 2, 26, 0.97) 40%, rgba(46, 38, 109, 0.7) 100%),
+    url("Assets/homepage/join\ us\ online\ 01.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px;
+}
+
+.home-media-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.home-media-desc {
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 32px;
+}
+
+.home-video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.home-video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ===== Testimony & Prayer ===== */
+.home-community {
+  padding: 100px 80px;
+  text-align: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.home-community-text {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.home-community-buttons {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-community-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #05021A;
+  color: white;
+  text-decoration: none;
+  padding: 18px 36px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.home-community-btn:hover {
+  background-color: #2e266d;
+}
+
+.bus-booking-simple {
+  background: linear-gradient(135deg, #2e266d 0%, #2e266d  0%);
+  padding: 40px 80px;
+}
+
+.bus-booking-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.bus-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #f4c542;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bus-booking-inner h3 {
+  font-size: 28px;
+  color: white;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.bus-booking-inner p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.bus-button {
+  background-color: #f4c542;
+  color: #000000;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.bus-button:hover {
+  background-color: #e0ad2e;
+  color: rgb(0, 0, 0);
+}
+
+@media (max-width: 768px) {
+  .bus-booking-simple {
+    padding: 30px 20px;
+  }
+
+  .bus-booking-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bus-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 0 20px;
+    min-height: 100svh;
+  }
+
+  .home-hero-heading {
+    font-size: 40px;
+  }
+
+  .home-hero-tagline {
+    font-size: 15px;
+  }
+
+  .home-hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .home-hero-btn-primary,
+  .home-hero-btn-secondary {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .service-times {
+    padding: 30px 20px;
+  }
+
+  .service-times-inner {
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .service-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .home-about {
+    grid-template-columns: 1fr;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+
+  .home-about-image img {
+    height: 280px;
+  }
+
+  .home-section-heading {
+    font-size: 30px;
+  }
+
+  .home-events {
+    padding: 60px 20px;
+  }
+
+  .home-events-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .home-event-card {
+    grid-template-columns: 1fr;
+  }
+
+  .home-event-poster img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .home-event-info {
+    padding: 24px;
+  }
+
+  .home-event-name {
+    font-size: 36px;
+  }
+
+  .home-media {
+    padding: 60px 20px;
+  }
+
+  .home-media-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .home-community {
+    padding: 60px 20px;
+  }
+
+  .home-community-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-community-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
